@@ -4,9 +4,11 @@
 
 Below is an outline of some of the tools and channels we're using to collaborate to build our specifications
 
-* [Groups.io](https://volumetric.groups.io/)
-* [GitHub](https://github.com/volumetricformat)
-* [Slack](vfa-org.slack.com)
+* [Groups.io](https://volumetric.groups.io/) - This area centralises all the admin requirements for VFA, i.e. email distribution lists, Working Group wiki pages, documentation/presentations, meeting schedule, calendar dates…..etc
+
+* [GitHub](https://github.com/volumetricformat)- These repository will form the basis for all VFA Working Group Activities.
+
+* [Slack](vfa-org.slack.com) - Platform for informal communication
 
 ## Working Group Overview 
 
