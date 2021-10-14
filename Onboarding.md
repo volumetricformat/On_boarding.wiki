@@ -6,9 +6,11 @@ Below is an outline of some of the tools and channels we're using to collaborate
 
 * [Groups.io](https://volumetric.groups.io/)
 * [GitHub](https://github.com/volumetricformat)
-* [Slack](vfa-org.slack.com)- 
+* [Slack](vfa-org.slack.com)
 
-## **[Capture-Acquisition](https://volumetric.groups.io/g/capture-acquisition)**
+## Working Group Overview 
+
+### **[Capture-Acquisition](https://volumetric.groups.io/g/capture-acquisition)**
 Working Group Scope - Volumetric capture/acquisition is the translation of the attributes of a live scene, within a defined volume, into digital attributes for the reconstruction of the scene in another space. Attributes can include but are not limited to, sensory data (visual, auditory, tactile, etc.), time and other properties.
 
 **Capture-Acquisition tools and links**
@@ -19,7 +21,7 @@ Working Group Scope - Volumetric capture/acquisition is the translation of the a
   - [Meeting Schedule](https://volumetric.groups.io/g/capture-acquisition/calendar)
   - [Files](https://volumetric.groups.io/g/capture-acquisition/files)
 
-## [Decode-Render](https://volumetric.groups.io/g/decode-render)
+### [Decode-Render](https://volumetric.groups.io/g/decode-render)
 Working Group Scope - The goal for the Decoder-Rendering working group is to define the specification for compression methodology and techniques for encoding and decoding Volumetric content. The group focuses on specifying the volumetric compressed media bit stream format and formalising the organisation of encoded media elements for efficient decoding of volumetric compressed data. The group also aims at developing and proposing recommendations and best practices for generating Volumetric compressed data.
 
 **Working Group tools and links**
@@ -30,7 +32,7 @@ Working Group Scope - The goal for the Decoder-Rendering working group is to def
   - [Meeting Schedule](https://volumetric.groups.io/g/decode-render/calendar)
   - [Files](https://volumetric.groups.io/g/decode-render/files) 
 
-## **[Persistent-metadata](https://volumetric.groups.io/g/persistent-metadata)**
+### **[Persistent-metadata](https://volumetric.groups.io/g/persistent-metadata)**
 Working Group Scope - Persistent Metadata will focus on creating a specification to identify and control the method by which data will flow throughout the workflow, from Acquisition to Playback. This will include methods for data transmission and control, interchange between processes and delivery to final output devices. Development of this control pipeline will provide for orderly delivery of data packets between individual processes and the workflow as a whole.
 
 **Working Group tools and links**
