@@ -2,7 +2,7 @@ Welcome to the VFA On_boarding wiki!
 
 # Welcome to the [Volumetric Format Association](https://www.volumetricformat.org/2021/05/12/technology-leaders-establish-the-volumetric-format-association/) community! 
 
-(Note - You will only be provided access to a working area(s) if your company has signed the associated charter)
+(Note - You will only be provided access to a working area(s) if your company has signed the associated Working Group charter)
 
 Below is an outline of some of the tools and channels we're using to collaborate to build our specifications
 
