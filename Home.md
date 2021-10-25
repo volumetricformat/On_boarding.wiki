@@ -2,6 +2,10 @@ Welcome to the VFA On_boarding wiki!
 
 # Welcome to the [Volumetric Format Association](https://www.volumetricformat.org/2021/05/12/technology-leaders-establish-the-volumetric-format-association/) community! 
 
+Please take an opportunity to review the information in this page. It will offer you an overview of the Working Groups (WGs) and the tools we using.
+
+Once you're ready please fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLSda-rhD0_UtEsGFX4PSt2y2FV00r2gUruGbyHb93b6a75uGjQ/viewform) to begin the onboarding process
+
 (Note - You will only be provided access to a working area(s) if your company has signed the associated Working Group charter)
 
 Below is an outline of some of the tools and channels we're using to collaborate to build our specifications
@@ -55,6 +59,10 @@ Working Group Scope - Persistent Metadata will focus on creating a specification
 * [Groups.io](https://volumetric.groups.io/g/persistent-metadata)
   - [Meeting Schedule](https://volumetric.groups.io/g/persistent-metadata/calendar)
   - [Files](https://volumetric.groups.io/g/persistent-metadata/files) 
+
+Please fill out [this form](https://docs.google.com/forms/d/e/1FAIpQLSda-rhD0_UtEsGFX4PSt2y2FV00r2gUruGbyHb93b6a75uGjQ/viewform) to begin the onboarding process.
+
+If you encounter any problems please contact - helpdesk@volumetricformat.org 
        
  
  
