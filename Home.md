@@ -1,6 +1,6 @@
 Welcome to the VFA On_boarding wiki!
 
-# Welcome to the [Volumetric Format Association](https://www.volumetricformat.org/2021/05/12/technology-leaders-establish-the-volumetric-format-association/) community! 
+# Welcome to the Volumetric Format Association community! 
 
 Please take an opportunity to review the information in this page as it'll offer you an overview of the Working Groups (WGs) and the tools we using.
 
