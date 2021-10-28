@@ -6,7 +6,7 @@ Please take an opportunity to review the information in this page as it'll offer
 
 Once you're ready please fill out **[this form](https://docs.google.com/forms/d/e/1FAIpQLSda-rhD0_UtEsGFX4PSt2y2FV00r2gUruGbyHb93b6a75uGjQ/viewform)** to begin the onboarding process
 
-(Note - You will only be provided access to a working area(s) if your company has signed the associated Working Group charter)
+**(Note - You will only be provided access to a working area(s) if your company has signed the associated Working Group charter)**
 
 Below is an outline of some of the tools and channels we're using to collaborate to build our specifications
 
@@ -32,6 +32,8 @@ Below is an outline of some of the tools and channels we're using to collaborate
 Working Group Scope - Volumetric capture/acquisition is the translation of the attributes of a live scene, within a defined volume, into digital attributes for the reconstruction of the scene in another space. Attributes can include but are not limited to, sensory data (visual, auditory, tactile, etc.), time and other properties.
 
 **Capture-Acquisition tools and links**
+> Access granted to Working Group members only
+
 * [Slack](https://vfa-org.slack.com/archives/C01SLQUMBMM)- Private slack channel for informal discussions
 * [Capture-Acquisition repository](https://github.com/volumetricformat/Capture-acquisition)
   - The [Readme](https://github.com/volumetricformat/Capture-acquisition#readme) file offers an over view of the projects in flight
@@ -43,6 +45,8 @@ Working Group Scope - Volumetric capture/acquisition is the translation of the a
 Working Group Scope - The goal for the Decoder-Rendering working group is to define the specification for compression methodology and techniques for encoding and decoding Volumetric content. The group focuses on specifying the volumetric compressed media bit stream format and formalising the organisation of encoded media elements for efficient decoding of volumetric compressed data. The group also aims at developing and proposing recommendations and best practices for generating Volumetric compressed data.
 
 **Working Group tools and links**
+> Access granted to Working Group members only
+
 * [Slack](https://vfa-org.slack.com/archives/C01SLQUMBMM)- Private slack channel for informal discussions
 * [Decode-Render repository](https://github.com/volumetricformat/Decode-Render)
   - The [Readme](https://github.com/volumetricformat/Decode-Render/blob/master/README.md) file offers an over view of the projects in flight
@@ -54,6 +58,7 @@ Working Group Scope - The goal for the Decoder-Rendering working group is to def
 Working Group Scope - Persistent Metadata will focus on creating a specification to identify and control the method by which data will flow throughout the workflow, from Acquisition to Playback. This will include methods for data transmission and control, interchange between processes and delivery to final output devices. Development of this control pipeline will provide for orderly delivery of data packets between individual processes and the workflow as a whole.
 
 **Working Group tools and links**
+> Access granted to Working Group members only
 
 * [Slack](https://vfa-org.slack.com/archives/C01T1QE3RU3)- Private slack channel for informal discussions
 * [Persistent-Metadata repository](https://github.com/volumetricformat/Persistent-metadata)   
