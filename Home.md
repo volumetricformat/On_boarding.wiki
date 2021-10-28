@@ -24,6 +24,8 @@ Below is an outline of some of the tools and channels we're using to collaborate
 
 * [Slack](vfa-org.slack.com) - Platform for informal communication
 
+* ['The way we work'](https://github.com/volumetricformat/the_way_we_work/blob/Master/Rules/the_way_we_work.md). Process guidelines of how we collaborate and work with each other - (Note: Repo is private - To view, send your GitHub username to  helpdesk@volumetricformat.org or sean@standardshub.io
+
 ## Working Group Overview 
 
 ### **[Capture-Acquisition](https://volumetric.groups.io/g/capture-acquisition)**
